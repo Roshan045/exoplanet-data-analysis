@@ -38,3 +38,11 @@ Key queries written across two phases:
 ## Dashboard
 View the interactive Tableau dashboard here:  
 [https://public.tableau.com/app/profile/roshan.patel2566/viz/exoplanets-dashboard/ExoplanetDashboard]
+
+## Structure
+
+exoplanet-analysis/
+│
+├── exoplanet_analysis.sql    # All SQL queries with comments
+├── exoplanet_analysis.xlsx   # Excel pivot tables and charts
+└── planets.csv               # Cleaned NASA dataset
